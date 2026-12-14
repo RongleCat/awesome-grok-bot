@@ -11384,6 +11384,15 @@
             "zh": "面向视频制作的厂商中立 Agent Skills 包（提示词、导戏、分镜、角色一致性、对白/音频、剪辑、模型适配与质检），可装进 Grok Bot 及其他 Agent Skills 客户端，不绑定单一生成器。",
             "ja": "動画向けのベンダー中立 Agent Skills パック（プロンプト、演出、絵コンテ、キャラ一貫性、台詞/音声、組み立て、アダプタ、QA）。Grok Bot など Agent Skills 対応クライアントに入れられ、特定ジェネレータに縛られない。"
           }
+        },
+        {
+          "title": "Teleion Org Brain — revision-locked remote MCP server for Grok Bot",
+          "url": "https://app.teleionlabs.com/grokbot",
+          "blurb": {
+            "en": "Remote Streamable HTTP MCP server (OAuth 2.1 + PKCE and static Bearer) with 14 starter kits that keeps approved prices, policies, and SOPs in an isolated workspace and returns automatic HOLD verdicts on pending drafts, expired promos, or missing records.",
+            "zh": "支持 OAuth 2.1（PKCE）与 Bearer 密钥的远程 Streamable HTTP MCP 服务，内置 14 套业务模板，将已审批价格、政策与 SOP 隔离存储，并在遇到未审草稿、过期活动或缺失记录时自动返回 HOLD 拦截结论。",
+            "ja": "OAuth 2.1（PKCE）および Bearer キー対応のリモート Streamable HTTP MCP サーバー。14 種のスターターキットを備え、承認済み価格・ポリシー・SOP を隔離管理し、未承認下書き・期限切れ特典・未登録項目に対して自動で HOLD 判定を返します。"
+          }
         }
       ]
     },
