@@ -11384,6 +11384,16 @@
             "zh": "面向视频制作的厂商中立 Agent Skills 包（提示词、导戏、分镜、角色一致性、对白/音频、剪辑、模型适配与质检），可装进 Grok Bot 及其他 Agent Skills 客户端，不绑定单一生成器。",
             "ja": "動画向けのベンダー中立 Agent Skills パック（プロンプト、演出、絵コンテ、キャラ一貫性、台詞/音声、組み立て、アダプタ、QA）。Grok Bot など Agent Skills 対応クライアントに入れられ、特定ジェネレータに縛られない。"
           }
+        },
+        {
+          "title": "aplai - free job-application skill (apl.ai)",
+          "url": "https://github.com/knat01/aplai-free-job-agent",
+          "source": "apl.ai",
+          "blurb": {
+            "en": "Free job-application skill with a Grok Bot cloud-computer adapter and .grok-plugin manifest: finds live direct ATS roles, tailors verified PDFs, pauses for explicit approval, and sends Gmail receipts.",
+            "zh": "免费求职申请技能（含 Grok Bot 云端电脑适配器和 .grok-plugin 清单）：直接搜索企业官网与 ATS 实时岗位，基于真实经历定制 PDF 简历和求职信，明确确认后再提交，并发送 Gmail 回执。",
+            "ja": "Grok Bot クラウド PC アダプタと .grok-plugin マニフェストを備えた無料求人応募スキル。企業の直接 ATS 求人を検索し、確認済み経歴のみで PDF を調整、明示的承認後に応募し Gmail 控えを送信します。"
+          }
         }
       ]
     },
