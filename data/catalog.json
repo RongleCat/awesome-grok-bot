@@ -11384,6 +11384,16 @@
             "zh": "面向视频制作的厂商中立 Agent Skills 包（提示词、导戏、分镜、角色一致性、对白/音频、剪辑、模型适配与质检），可装进 Grok Bot 及其他 Agent Skills 客户端，不绑定单一生成器。",
             "ja": "動画向けのベンダー中立 Agent Skills パック（プロンプト、演出、絵コンテ、キャラ一貫性、台詞/音声、組み立て、アダプタ、QA）。Grok Bot など Agent Skills 対応クライアントに入れられ、特定ジェネレータに縛られない。"
           }
+        },
+        {
+          "title": "Zambo Receipt Bot — Grok Bot template",
+          "url": "https://x.ai/bot/AXD8poR15Ozom1w8jJrcm",
+          "source": "pr-zambodotdev-20261222",
+          "blurb": {
+            "en": "Shared Grok Bot template by Brennan Zambo that collects, verifies, and files tamper-evident Zambo receipts for every job a Grok Bot team or AI swarm runs on any AI, sends a nightly digest of proof links, and turns a finished job into one handover link a client or boss can inspect and Accept or Flag.",
+            "zh": "Brennan Zambo 分享的 Grok Bot 模板：为 Grok Bot 团队或 AI 集群在任意 AI 上完成的每项工作收集、核验并归档防篡改的 Zambo 收据，每晚发送证明链接摘要，并把完成的工作变成一条可供客户或上级查看并选择接受或标记的交接链接。",
+            "ja": "Brennan Zambo が共有した Grok Bot テンプレート。Grok Bot チームや AI スワームが任意の AI で行う各ジョブについて、改ざん検知可能な Zambo レシートを収集・検証・記録し、証明リンクの夜間ダイジェストを送り、完了したジョブを顧客や上司が確認して Accept または Flag できる 1 本の引き渡しリンクにする。"
+          }
         }
       ]
     },
