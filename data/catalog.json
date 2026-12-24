@@ -11384,6 +11384,16 @@
             "zh": "面向视频制作的厂商中立 Agent Skills 包（提示词、导戏、分镜、角色一致性、对白/音频、剪辑、模型适配与质检），可装进 Grok Bot 及其他 Agent Skills 客户端，不绑定单一生成器。",
             "ja": "動画向けのベンダー中立 Agent Skills パック（プロンプト、演出、絵コンテ、キャラ一貫性、台詞/音声、組み立て、アダプタ、QA）。Grok Bot など Agent Skills 対応クライアントに入れられ、特定ジェネレータに縛られない。"
           }
+        },
+        {
+          "title": "traxy — B2B lead prospecting MCP plugin for Grok Bot",
+          "url": "https://github.com/traxy-ai/traxy-plugin",
+          "source": "GB-2208",
+          "blurb": {
+            "en": "traxy plugin for Cursor and Grok Bot that connects to the hosted traxy MCP so the agent can find B2B leads, run ICP prospecting, and work LinkedIn and email outbound.",
+            "zh": "面向 Cursor 和 Grok Bot 的 traxy 插件：连接托管的 traxy MCP，让智能体查找 B2B 线索、按理想客户画像做潜客开发，并处理 LinkedIn 与邮件外联。",
+            "ja": "Cursor と Grok Bot 向けの traxy プラグイン。ホスト型の traxy MCP に接続し、B2B リードの発見、ICP に沿ったプロスペクティング、LinkedIn とメールのアウトバウンドをエージェントが行えるようにします。"
+          }
         }
       ]
     },
