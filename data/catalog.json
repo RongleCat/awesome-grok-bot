@@ -15694,6 +15694,16 @@
             "zh": "在 Grok Bot 云电脑上接入 OpenCode Free 零价模型的脚本与文档（本机 opencode serve、每日雷达扫描、助手分流），不会自动切到付费模型。",
             "ja": "Grok Bot クラウドコンピュータで OpenCode Free のゼロ価格モデルを使うスクリプトと文書（ローカル opencode serve、毎日のレーダー、アシスタント分流）。有料への自動切替なし。"
           }
+        },
+        {
+          "title": "GrokBot Dock — ask Grok Bot from local coding agents",
+          "url": "https://github.com/lucioamor/grokbot-dock",
+          "source": "pr-lucioamor-grokbot-dock",
+          "blurb": {
+            "en": "Open-source CLI, plugins and MCP server that lets Codex, Claude Code, Grok Build and other local agents ask Grok Bot through a routine webhook and read replies from a shared Drive inbox.",
+            "zh": "开源命令行、插件与 MCP 服务器：让 Codex、Claude Code、Grok Build 等本地代理经 routine webhook 向 Grok Bot 提问，并从共享的 Drive 收件箱读取回复。",
+            "ja": "オープンソースの CLI、プラグイン、MCP サーバー。Codex、Claude Code、Grok Build などのローカルエージェントが routine webhook 経由で Grok Bot に質問し、共有の Drive 受信箱から返信を読めます。"
+          }
         }
       ]
     },
