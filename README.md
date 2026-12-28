@@ -1262,6 +1262,7 @@
 
 ## Open-Source Alternatives
 
+- [Alook](https://alook.ai/blog/grok-bot-alternatives) ([GitHub](https://github.com/alookai/alook)) - Open-source (Apache-2.0) multiplayer team chat workspace connecting local Grok, Claude Code, Codex, and OpenCode agents into shared channels with mobile/web remote control, webhooks/schedules, and zero per-seat pricing.
 - [Grok Bot event bridge — JSONL queue + webhook wake](https://github.com/tqd118/grok-bot-event-bridge) - Personal event-driven bridge that lets a colleague bot append to a local JSONL queue and wake a Helper Grok Bot via webhook routine without inbound HTTP or busy polling.
 - [Grok Bot SDLC portable — host-agnostic bot definition pack](https://github.com/dsickles/grok-bot-sdlc-portable) - Public markdown pack of seven cloud Grok Bot roles for an SDLC pipeline (backlog through docs), with personal overlays kept out of git so jobs stay portable across hosts.
 - [BOTELLIGENCE — Grok Bot fleet control-center kit](https://github.com/vsgellon/botelligence-control-center) - Installable stdlib-only Python cockpit for a private Grok Bot fleet, showing health, self-reports, and safety alerts while forwarding optimize/pause/rollback actions to a managing bot webhook.
