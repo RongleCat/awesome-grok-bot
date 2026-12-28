@@ -11384,6 +11384,16 @@
             "zh": "面向视频制作的厂商中立 Agent Skills 包（提示词、导戏、分镜、角色一致性、对白/音频、剪辑、模型适配与质检），可装进 Grok Bot 及其他 Agent Skills 客户端，不绑定单一生成器。",
             "ja": "動画向けのベンダー中立 Agent Skills パック（プロンプト、演出、絵コンテ、キャラ一貫性、台詞/音声、組み立て、アダプタ、QA）。Grok Bot など Agent Skills 対応クライアントに入れられ、特定ジェネレータに縛られない。"
           }
+        },
+        {
+          "title": "DownAlert Alerts: outage and recovery alerts for AI, MCP, and infrastructure",
+          "url": "https://x.ai/bot/h19366w12BUEaJayM3Awa",
+          "source": "community-submission",
+          "blurb": {
+            "en": "Shared Grok Bot template that alerts users to outages and recoveries across 71 services, and helps show if the AI model, MCP connector, or infrastructure is failing.",
+            "zh": "可分享的 Grok Bot 模板：针对 71 项服务发送故障与恢复提醒，并帮助判断是 AI 模型、MCP 连接器还是基础设施出现故障。",
+            "ja": "共有可能な Grok Bot テンプレート。71 のサービスについて障害と復旧を通知し、AI モデル、MCP コネクタ、インフラのどれに問題があるかの切り分けを助けます。"
+          }
         }
       ]
     },
