@@ -1,6 +1,6 @@
 {
   "name": "awesome-grok-bot",
-  "updated": "2026-10-10",
+  "updated": "2026-12-31",
   "product": {
     "en": "Grok Bot is the always-on AI teammate launched 2026-08-11 by xAI/SpaceXAI with Cursor. Each Bot shares one persistent cloud computer (browser, files, terminal) and keeps working after you close the laptop. It is not grok.com chat, Grok Imagine, or a Grok 4.x model writeup.",
     "zh": "Grok Bot 是 2026-08-11 由 xAI/SpaceXAI 与 Cursor 上线的 always-on 云电脑队友。每个 Bot 共享一台持久云电脑（浏览器、文件、终端），合上笔记本也不停。它不是 grok.com 聊天、Grok Imagine，也不是 Grok 4.x 模型评测。",
@@ -1315,6 +1315,16 @@
         "ja": "チュートリアルとガイド"
       },
       "items": [
+        {
+          "title": "Turn a question on X into a video ad with Grok Bot",
+          "url": "https://fabloads.com/blog/grok-bot-video-ads/",
+          "source": "GB-2208",
+          "blurb": {
+            "en": "Use Grok Bot to find a buyer question on X, plan one continuous shot to test the claim and optionally connect Fablo over MCP.",
+            "zh": "用 Grok Bot 在 X 上查找买家的疑问，设计一个连续镜头验证产品卖点，也可选择通过 MCP 连接 Fablo。",
+            "ja": "Grok Bot で X 上の購入者の疑問を探し、商品の特徴を実際に確かめるワンカットを設計する手順。必要に応じて MCP で Fablo に接続できる。"
+          }
+        },
         {
           "title": "GrokBot DevFlow — SHP agent team workflow",
           "url": "https://github.com/sheepnir/GrokBot_DevFlow",
